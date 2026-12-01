@@ -1,16 +1,16 @@
 {
-  "version": "3.0.7",
-  "versionCode": 30007,
+  "version": "3.0.8",
+  "versionCode": 30008,
   "size": 16453809,
-  "sha256": "cd50211d299a009bda2d29f35ccee8f6d1cae2e3372757613cc23a6f19933b15",
-  "apk": "https://ghfast.top/https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.7.apk",
-  "notes": "自用精灵 v3.0.7\n\n更新下载时不会再被误点关掉，进度和结果都看得见；覆盖安装即可。",
-  "date": "2026-11-15",
-  "builtAt": 1794726264,
+  "sha256": "d85ab17e503571742b4b1c4fad94b555d228af394508de47cc2520c560d20c3c",
+  "apk": "https://ghfast.top/https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.8.apk",
+  "notes": "自用精灵 v3.0.8\n\n录坐标时底部的按钮不再挡住准星，屏幕最下沿的点也能准确拖到；覆盖安装即可。",
+  "date": "2026-12-02",
+  "builtAt": 1796147123,
   "apks": [
-    "https://ghfast.top/https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.7.apk",
-    "https://cdn.jsdelivr.net/gh/8nn-z/auto-fairy-releases@dist/fairy-3.0.7.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.7.apk",
-    "https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.7.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.8.apk",
+    "https://cdn.jsdelivr.net/gh/8nn-z/auto-fairy-releases@dist/fairy-3.0.8.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.8.apk",
+    "https://raw.githubusercontent.com/8nn-z/auto-fairy-releases/dist/fairy-3.0.8.apk"
   ]
 }
